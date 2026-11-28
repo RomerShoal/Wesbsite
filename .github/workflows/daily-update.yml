@@ -18,12 +18,14 @@ jobs:
         with:
           python-version: '3.12'
       - name: Check official sites and press RSS
-        run: python scripts/daily.py
+        run: |
+          python scripts/daily.py
+          python scripts/render_archive.py
       - name: Commit daily discovery data
         run: |
           git config user.name "NESE daily watch bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/daily.json data/source_state.json
+          git add data/daily.json data/source_state.json index.html sitemap.xml
           if ! git diff --cached --quiet; then
             git commit -m "Update NESE daily discovery"
             git push

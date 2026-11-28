@@ -1,0 +1,28 @@
+name: Notify IndexNow after production deployment
+on:
+  status:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: nese-search-notification
+  cancel-in-progress: true
+jobs:
+  notify:
+    if: github.event_name == 'workflow_dispatch' || (github.event.context == 'Vercel' && github.event.state == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Verify production host and submit canonical URLs
+        env:
+          EVENT_SHA: ${{ github.event.sha }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" = "status" ] && [ "$(git rev-parse HEAD)" != "$EVENT_SHA" ]; then
+            echo "Deployment is not the current production branch; skipping."
+            exit 0
+          fi
+          python scripts/notify_search.py
