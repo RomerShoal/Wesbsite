@@ -1,0 +1,8 @@
+# Public research site. Search indexing is welcome.
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://nese-tracker.vercel.app/sitemap.xml
