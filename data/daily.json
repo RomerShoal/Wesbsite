@@ -1,48 +1,56 @@
 {
-  "checked_at": "2026-12-01 03:56 UTC",
+  "checked_at": "2026-12-02 11:51 UTC",
   "items": [
     {
       "title": "Official page content changed — Williams NESE application",
       "url": "https://www.williams.com/nese-njdep-application/",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-01T03:56:40.012565+00:00"
+      "discovered_at": "2026-12-02T11:51:06.280008+00:00"
     },
     {
       "title": "Official page content changed — NYSDEC notices",
       "url": "https://dec.ny.gov/news/environmental-notice-bulletin",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-01T03:56:40.012565+00:00"
+      "discovered_at": "2026-12-02T11:51:06.280008+00:00"
     },
     {
       "title": "Official page content changed — ACHP",
       "url": "https://www.achp.gov/",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-01T03:56:40.012565+00:00"
+      "discovered_at": "2026-12-02T11:51:06.280008+00:00"
     },
     {
       "title": "Official page content changed — NJ HPO",
       "url": "https://dep.nj.gov/hpo/",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-01T03:56:40.012565+00:00"
+      "discovered_at": "2026-12-02T11:51:06.280008+00:00"
     },
     {
-      "title": "Official page content changed — NY SHPO",
-      "url": "https://parks.ny.gov/shpo/",
-      "date": "2026-12-01",
-      "kind": "official-change",
-      "verification": "unverified",
-      "discovered_at": "2026-12-01T03:56:40.012565+00:00"
+      "title": "Builders of the controversial Northeast Supply Enhancement pipeline have reapplied for a key New Jersey permit after a federal appeals court threw out the project’s previous approval. The project includes a 17.4-mile underwater... - NewsBreak: Local ",
+      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPQ0VTLU4wMEJ6OC12cGh2WDFzZC1CWE9nQ3lWd0dSWTRRSDZhbmtjcDdkcmNLTlN3RlpiaFVkclpqSE9ZNzlMRTU1RENYYmxJR0lYMlBMZEVPMWRzbnFUR2c3OGxlT2JwQXlmZmVmVVhDNjN5b0JEUFZLaEN1Qks0aDM5cllScWcxUTdERWJTX0QxYURXb2dwX3hnc25mU3c5YTI2anJvRGUwWmFRaW1zSmViMkxfVXZKbXVTalZfWUNOQ25PcHJrZXZMLXdtZkFyajNfcmswUmhrWEEyNmhSRUs3ME5tcVBqczVTb3NWQTNnNVdUWHFNX2hySjg1VWpUSkdsU0d3X0RmOHdrbzhUdVZXRWlScVZibXdQdDByT2pkdFp6bVl2bWF4YjRmRWJ1c1ZhZjEyT09ZSVZ6V19vY3dKUjYzS1diazdzYk02b0dNTjBFWmFWaXFGOW44Y0ZGd3c3N0phTElzcUdtQ2djZVl5RU1zVUd6UTN4S2VPVmczYkk2OGNzUzFxWVJHOFJIRTFzRHRBZFY3ODl6WGFlUXNENUI3Z2VhMjU4?oc=5",
+      "date": "Tue, 01 Dec 2026 21:06:34 GMT",
+      "publisher": "NewsBreak: Local News & Alerts",
+      "kind": "press-lead",
+      "verification": "unverified"
     }
   ],
   "press_archive": [
+    {
+      "title": "Builders of the controversial Northeast Supply Enhancement pipeline have reapplied for a key New Jersey permit after a federal appeals court threw out the project’s previous approval. The project includes a 17.4-mile underwater... - NewsBreak: Local ",
+      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPQ0VTLU4wMEJ6OC12cGh2WDFzZC1CWE9nQ3lWd0dSWTRRSDZhbmtjcDdkcmNLTlN3RlpiaFVkclpqSE9ZNzlMRTU1RENYYmxJR0lYMlBMZEVPMWRzbnFUR2c3OGxlT2JwQXlmZmVmVVhDNjN5b0JEUFZLaEN1Qks0aDM5cllScWcxUTdERWJTX0QxYURXb2dwX3hnc25mU3c5YTI2anJvRGUwWmFRaW1zSmViMkxfVXZKbXVTalZfWUNOQ25PcHJrZXZMLXdtZkFyajNfcmswUmhrWEEyNmhSRUs3ME5tcVBqczVTb3NWQTNnNVdUWHFNX2hySjg1VWpUSkdsU0d3X0RmOHdrbzhUdVZXRWlScVZibXdQdDByT2pkdFp6bVl2bWF4YjRmRWJ1c1ZhZjEyT09ZSVZ6V19vY3dKUjYzS1diazdzYk02b0dNTjBFWmFWaXFGOW44Y0ZGd3c3N0phTElzcUdtQ2djZVl5RU1zVUd6UTN4S2VPVmczYkk2OGNzUzFxWVJHOFJIRTFzRHRBZFY3ODl6WGFlUXNENUI3Z2VhMjU4?oc=5",
+      "date": "Tue, 01 Dec 2026 21:06:34 GMT",
+      "publisher": "NewsBreak: Local News & Alerts",
+      "kind": "press-lead",
+      "verification": "unverified"
+    },
     {
       "date": "2026-11-25",
       "publisher": "Franklin Reporter & Advocate",
@@ -460,6 +468,14 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVlqa0VHWEU3V21mSWd0d1ZlcGpxWWp5ZjViVl9Ld3RPOXRuYUdHR2JRN093OXk5cVNIdXMwUnZXRlNIcm5jSVJPTkFqYV9nbmd5SVJraDRyT0VYbzBFUGlTdUpjOTFuZEVlZHJxMldWOFktM3ZmZlNxTmRZdS14RklNbEZYa3JXN01FUXM2VXNCNkhjZW41QjJ6cktQNEdEZS0waWdJakYtQQ?oc=5",
       "date": "Fri, 07 Nov 2025 08:00:00 GMT",
       "publisher": "Williams Companies",
+      "kind": "press-lead",
+      "verification": "unverified"
+    },
+    {
+      "title": "New York approves Northeast Supply Enhancement Project permits - Newsday",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1ZXUkVEVmxWT3k4RHoyVDZVdEVqUW9aSnRfc1ZFRU9UV3JCZVIwbVh3YUd3YmNUdGNkcFF1aldCd3RfRWlrYUJBWkhQbkkzdkFyYVRDYXJPSkxUTzV4WmpOcE9JcUlYeUNGenRvRlJvRzZBM3FhRWhXRFE2R1FHbnBBeGRLdXl4c0ExcENILVE4bXVfbGh5NDRwYWNsdjU4c1B0cg?oc=5",
+      "date": "Fri, 07 Nov 2025 08:00:00 GMT",
+      "publisher": "Newsday",
       "kind": "press-lead",
       "verification": "unverified"
     },
