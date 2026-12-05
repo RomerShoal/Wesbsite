@@ -1,6 +1,38 @@
 {
-  "checked_at": "2026-12-04 21:30 UTC",
+  "checked_at": "2026-12-05 21:19 UTC",
   "items": [
+    {
+      "title": "Official page content changed — Williams NESE application",
+      "url": "https://www.williams.com/nese-njdep-application/",
+      "date": "2026-12-05",
+      "kind": "official-change",
+      "verification": "unverified",
+      "discovered_at": "2026-12-05T21:19:35.243291+00:00"
+    },
+    {
+      "title": "Official page content changed — NYSDEC notices",
+      "url": "https://dec.ny.gov/news/environmental-notice-bulletin",
+      "date": "2026-12-05",
+      "kind": "official-change",
+      "verification": "unverified",
+      "discovered_at": "2026-12-05T21:19:35.243291+00:00"
+    },
+    {
+      "title": "Official page content changed — ACHP",
+      "url": "https://www.achp.gov/",
+      "date": "2026-12-05",
+      "kind": "official-change",
+      "verification": "unverified",
+      "discovered_at": "2026-12-05T21:19:35.243291+00:00"
+    },
+    {
+      "title": "Official page content changed — NJ HPO",
+      "url": "https://dep.nj.gov/hpo/",
+      "date": "2026-12-05",
+      "kind": "official-change",
+      "verification": "unverified",
+      "discovered_at": "2026-12-05T21:19:35.243291+00:00"
+    },
     {
       "title": "Official page content changed — NJDEP NESE",
       "url": "https://dep.nj.gov/nese/",
@@ -10,40 +42,8 @@
       "discovered_at": "2026-12-04T21:30:10.962778+00:00"
     },
     {
-      "title": "Official page content changed — Williams NESE application",
-      "url": "https://www.williams.com/nese-njdep-application/",
-      "date": "2026-12-04",
-      "kind": "official-change",
-      "verification": "unverified",
-      "discovered_at": "2026-12-04T21:30:10.962778+00:00"
-    },
-    {
       "title": "Official page content changed — NJDEP bulletin",
       "url": "https://dep.nj.gov/bulletin/",
-      "date": "2026-12-04",
-      "kind": "official-change",
-      "verification": "unverified",
-      "discovered_at": "2026-12-04T21:30:10.962778+00:00"
-    },
-    {
-      "title": "Official page content changed — NYSDEC notices",
-      "url": "https://dec.ny.gov/news/environmental-notice-bulletin",
-      "date": "2026-12-04",
-      "kind": "official-change",
-      "verification": "unverified",
-      "discovered_at": "2026-12-04T21:30:10.962778+00:00"
-    },
-    {
-      "title": "Official page content changed — ACHP",
-      "url": "https://www.achp.gov/",
-      "date": "2026-12-04",
-      "kind": "official-change",
-      "verification": "unverified",
-      "discovered_at": "2026-12-04T21:30:10.962778+00:00"
-    },
-    {
-      "title": "Official page content changed — NJ HPO",
-      "url": "https://dep.nj.gov/hpo/",
       "date": "2026-12-04",
       "kind": "official-change",
       "verification": "unverified",
