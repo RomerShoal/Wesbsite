@@ -1,37 +1,37 @@
 {
-  "checked_at": "2026-12-08 03:00 UTC",
+  "checked_at": "2026-12-09 00:08 UTC",
   "items": [
     {
       "title": "Official page content changed — Williams NESE application",
       "url": "https://www.williams.com/nese-njdep-application/",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-08T03:00:25.967367+00:00"
+      "discovered_at": "2026-12-09T00:08:36.359127+00:00"
     },
     {
       "title": "Official page content changed — NYSDEC notices",
       "url": "https://dec.ny.gov/news/environmental-notice-bulletin",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-08T03:00:25.967367+00:00"
+      "discovered_at": "2026-12-09T00:08:36.359127+00:00"
     },
     {
       "title": "Official page content changed — ACHP",
       "url": "https://www.achp.gov/",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-08T03:00:25.967367+00:00"
+      "discovered_at": "2026-12-09T00:08:36.359127+00:00"
     },
     {
       "title": "Official page content changed — NJ HPO",
       "url": "https://dep.nj.gov/hpo/",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-08T03:00:25.967367+00:00"
+      "discovered_at": "2026-12-09T00:08:36.359127+00:00"
     },
     {
       "title": "Official page content changed — NY SHPO",
@@ -40,14 +40,6 @@
       "kind": "official-change",
       "verification": "unverified",
       "discovered_at": "2026-12-08T03:00:25.967367+00:00"
-    },
-    {
-      "title": "Governor Sherrill Can Bury the NESE Pipeline for Good - TAPinto",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2RIa291eS1pVnFSb2N4M2M2Smxxb3N2UmgyZVFCXzNYcG5KSlZOTVBldnY0MmppQ0hBMmhiQzM5T1NWb3F2ODNzQ2NzUHZUMjZZZHc0NnZoUUdXcmg0Mjk3RUVybzhQVldpTUlTUF9Sd0hmVDhvUVVUTl9TcUtES0ZKd1BnY1hNam83OXlPZHdTZUJlOU5Ubi1Od2tFRi1FZDJaRGhMSmZmeXg1ZGhUWmJoak4?oc=5",
-      "date": "Mon, 07 Dec 2026 11:37:11 GMT",
-      "publisher": "TAPinto",
-      "kind": "press-lead",
-      "verification": "unverified"
     }
   ],
   "press_archive": [
@@ -508,6 +500,14 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOblZNeG9aRktYTmFFcTVObE56Y0pKT1lPLUYtOWFLd1NISDN3a0FaRnBSbmNCQnlIMzcxMUk2dEpjREIxTmZhcHNyaFpmUExOOEpjYk5XclJ1YnpIMTN6VkZGdEhjOTRJU1BWM1hJZ0pDc1BsQ2F6UjZPak9qS3dZNG5DVDJTWTFIOUZtcWp1dVh1cXV4ZHNJRzRnN0w2eDdPUU5PZ09yemMwTksxYklOQ1NwMEVzT2hnbmg3SUtNWkFLckU?oc=5",
       "date": "Fri, 07 Nov 2025 08:00:00 GMT",
       "publisher": "Pipeline and Gas Journal",
+      "kind": "press-lead",
+      "verification": "unverified"
+    },
+    {
+      "title": "Williams secures key permits for Northeast Supply Enhancement project By Investing.com - Investing.com Canada",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR25hWlZHdTVsallqWjJhaTZseHNmZVh1OGd5dVJ1SnNOYTg3VjBYSUpzNTZJRW83OHp0M0xPSXNrb3JMaHR1ekNhemo1SkZ4TFYzLWd6d2NlNlBMeFNuNnZmc2FtRlhFX3hvajZPNy1jSGtOeHFIcmFKZzRNZEFiQl9Wc1RSeDFMNjR3UHlkVEVuMEZIUGRCNVdsUVZ2Y3NSTHd6bEswNFhScEJKRV9QRmlmb1ZiN2NSOTFSNXYwQnBnSkE?oc=5",
+      "date": "Fri, 07 Nov 2025 08:00:00 GMT",
+      "publisher": "Investing.com Canada",
       "kind": "press-lead",
       "verification": "unverified"
     },
