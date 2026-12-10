@@ -1,45 +1,53 @@
 {
-  "checked_at": "2026-12-09 00:08 UTC",
+  "checked_at": "2026-12-10 04:15 UTC",
   "items": [
+    {
+      "title": "Official page content changed — NJDEP NESE",
+      "url": "https://dep.nj.gov/nese/",
+      "date": "2026-12-10",
+      "kind": "official-change",
+      "verification": "unverified",
+      "discovered_at": "2026-12-10T04:15:55.905459+00:00"
+    },
     {
       "title": "Official page content changed — Williams NESE application",
       "url": "https://www.williams.com/nese-njdep-application/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-09T00:08:36.359127+00:00"
+      "discovered_at": "2026-12-10T04:15:55.905459+00:00"
+    },
+    {
+      "title": "Official page content changed — NJDEP bulletin",
+      "url": "https://dep.nj.gov/bulletin/",
+      "date": "2026-12-10",
+      "kind": "official-change",
+      "verification": "unverified",
+      "discovered_at": "2026-12-10T04:15:55.905459+00:00"
     },
     {
       "title": "Official page content changed — NYSDEC notices",
       "url": "https://dec.ny.gov/news/environmental-notice-bulletin",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-09T00:08:36.359127+00:00"
+      "discovered_at": "2026-12-10T04:15:55.905459+00:00"
     },
     {
       "title": "Official page content changed — ACHP",
       "url": "https://www.achp.gov/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-09T00:08:36.359127+00:00"
+      "discovered_at": "2026-12-10T04:15:55.905459+00:00"
     },
     {
       "title": "Official page content changed — NJ HPO",
       "url": "https://dep.nj.gov/hpo/",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-09T00:08:36.359127+00:00"
-    },
-    {
-      "title": "Official page content changed — NY SHPO",
-      "url": "https://parks.ny.gov/shpo/",
-      "date": "2026-12-08",
-      "kind": "official-change",
-      "verification": "unverified",
-      "discovered_at": "2026-12-08T03:00:25.967367+00:00"
+      "discovered_at": "2026-12-10T04:15:55.905459+00:00"
     }
   ],
   "press_archive": [
@@ -543,6 +551,14 @@
       "verification": "unverified"
     },
     {
+      "title": "Op-Ed | A bridge to affordability: Why New Yorkers need the NESE pipeline - amNewYork",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GX3VWclRuLUM5eGVRVk9qZlNRb0tCWVNWb1ZJSEJyeU5oUy1WSXVyc2ltVno3bExtWWIxaUtWMGQtNFpicUk5bnhOZnF3LTRxWTQ1VnRRNUdDd1dCc2taN0VIekZBV0dya2w3N3dUTHNGUTdRd3dn?oc=5",
+      "date": "Wed, 24 Sep 2025 07:00:00 GMT",
+      "publisher": "amNewYork",
+      "kind": "press-lead",
+      "verification": "unverified"
+    },
+    {
       "title": "Activists, Officials Renew Opposition to NESE Pipeline at Bayshore Rally - Two River Times",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkk4bmFZS25YY3ZnTlZKa2gwei1LdkxTYTR1bExiQTJDeXI0RUtyMTEzMVVnV3BGWHA3MEVReGF4ZE9hYlJoWG14ZDVZMlRIRnFseGRIX3JIbVYtTU1DZEV0b3JSSnBJUlJqVUU2cFZkLUVjaVBZb0thOVFRdkhBSzg2RUEtMjZSeDNvQ2xxaENIMUx1eWpQNnhiSm1TR3c?oc=5",
       "date": "Sat, 20 Sep 2025 07:00:00 GMT",
@@ -584,6 +600,14 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yWVJaQUZHVHl1WGZnUnYtRjM3YTJDTGg4MlRxcE1uVTVyS19OQVJuTzk5VE1BNEg0dHBtS2xacUhScHNWMjEyYmxwcFU4Ri1nMlUwV0x2dnl3SjlSS0xjRXJTT24tekxRRDlJdVdqc0JCN1hSVlE?oc=5",
       "date": "Wed, 13 Aug 2025 07:00:00 GMT",
       "publisher": "Congressman Jerrold Nadler (.gov)",
+      "kind": "press-lead",
+      "verification": "unverified"
+    },
+    {
+      "title": "Sen. Krueger's Comments Opposing the NESE Pipeline - The New York State Senate (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTi1aemE1VmRKTTFnbVdOQTZrZDdMaVNIMHFmZXpoeG1WRk1mM25YVzdaMmZVeGFWWEMyYmhLbXVPWGxrX2dYVGNWS1dvbWJ1Y3FtZFJkZ18tUGN5bGxOR1JMb0l5b3ZhNVZxMk5GcG96VjI0ZmJuak9IQUhodHVyQk9GZFhnajYxVWRoYjFQRHl2a2UwcnR2aW84NVY3Nk95bGtLRmtFRQ?oc=5",
+      "date": "Thu, 24 Jul 2025 07:00:00 GMT",
+      "publisher": "The New York State Senate (.gov)",
       "kind": "press-lead",
       "verification": "unverified"
     },
