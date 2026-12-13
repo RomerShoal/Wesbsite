@@ -1,6 +1,46 @@
 {
-  "checked_at": "2026-12-12 06:35 UTC",
+  "checked_at": "2026-12-13 05:15 UTC",
   "items": [
+    {
+      "title": "Official page content changed — Williams NESE application",
+      "url": "https://www.williams.com/nese-njdep-application/",
+      "date": "2026-12-13",
+      "kind": "official-change",
+      "verification": "unverified",
+      "discovered_at": "2026-12-13T05:15:50.653875+00:00"
+    },
+    {
+      "title": "Official page content changed — NYSDEC notices",
+      "url": "https://dec.ny.gov/news/environmental-notice-bulletin",
+      "date": "2026-12-13",
+      "kind": "official-change",
+      "verification": "unverified",
+      "discovered_at": "2026-12-13T05:15:50.653875+00:00"
+    },
+    {
+      "title": "Official page content changed — USACE NY District",
+      "url": "https://www.nan.usace.army.mil/Missions/Regulatory/Regulatory-Public-Notices/",
+      "date": "2026-12-13",
+      "kind": "official-change",
+      "verification": "unverified",
+      "discovered_at": "2026-12-13T05:15:50.653875+00:00"
+    },
+    {
+      "title": "Official page content changed — ACHP",
+      "url": "https://www.achp.gov/",
+      "date": "2026-12-13",
+      "kind": "official-change",
+      "verification": "unverified",
+      "discovered_at": "2026-12-13T05:15:50.653875+00:00"
+    },
+    {
+      "title": "Official page content changed — NJ HPO",
+      "url": "https://dep.nj.gov/hpo/",
+      "date": "2026-12-13",
+      "kind": "official-change",
+      "verification": "unverified",
+      "discovered_at": "2026-12-13T05:15:50.653875+00:00"
+    },
     {
       "title": "Official page content changed — NJDEP NESE",
       "url": "https://dep.nj.gov/nese/",
@@ -10,48 +50,8 @@
       "discovered_at": "2026-12-12T06:35:55.419892+00:00"
     },
     {
-      "title": "Official page content changed — Williams NESE application",
-      "url": "https://www.williams.com/nese-njdep-application/",
-      "date": "2026-12-12",
-      "kind": "official-change",
-      "verification": "unverified",
-      "discovered_at": "2026-12-12T06:35:55.419892+00:00"
-    },
-    {
       "title": "Official page content changed — NJDEP bulletin",
       "url": "https://dep.nj.gov/bulletin/",
-      "date": "2026-12-12",
-      "kind": "official-change",
-      "verification": "unverified",
-      "discovered_at": "2026-12-12T06:35:55.419892+00:00"
-    },
-    {
-      "title": "Official page content changed — NYSDEC notices",
-      "url": "https://dec.ny.gov/news/environmental-notice-bulletin",
-      "date": "2026-12-12",
-      "kind": "official-change",
-      "verification": "unverified",
-      "discovered_at": "2026-12-12T06:35:55.419892+00:00"
-    },
-    {
-      "title": "Official page content changed — USACE NY District",
-      "url": "https://www.nan.usace.army.mil/Missions/Regulatory/Regulatory-Public-Notices/",
-      "date": "2026-12-12",
-      "kind": "official-change",
-      "verification": "unverified",
-      "discovered_at": "2026-12-12T06:35:55.419892+00:00"
-    },
-    {
-      "title": "Official page content changed — ACHP",
-      "url": "https://www.achp.gov/",
-      "date": "2026-12-12",
-      "kind": "official-change",
-      "verification": "unverified",
-      "discovered_at": "2026-12-12T06:35:55.419892+00:00"
-    },
-    {
-      "title": "Official page content changed — NJ HPO",
-      "url": "https://dep.nj.gov/hpo/",
       "date": "2026-12-12",
       "kind": "official-change",
       "verification": "unverified",
@@ -466,6 +466,14 @@
       "verification": "unverified"
     },
     {
+      "title": "The Northeast Supply Enhancement pipeline should have been rejected - theticker.org",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdEN3S2JUQkRuV3pqMU9YX1dhWG1VWnJLSExrSG1ReGo3Y3JObTdZTWlZYmxIZmVOY0wyQ2JVdHZwVmVsVHFiRXF3VE0zMHFYdFd2U1hQNFVkVmxSWC00N3AzS3JIUlg0eU9DWThWOGU0TEtSR3A3WDhXNzhBcHRyaVZZTVcwWE0tTzc3OEJPQm51VWNyN09POHozXzZzQl85SzNBR3MzOXM?oc=5",
+      "date": "Mon, 24 Nov 2025 08:00:00 GMT",
+      "publisher": "theticker.org",
+      "kind": "press-lead",
+      "verification": "unverified"
+    },
+    {
       "title": "‘We will continue to fight:’ Staten Island environmental group sues state over NESE pipeline - SILive.com",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbjlDYUZidVliRGYyWENtQzZ5XzVIOUdqOXZraWd0NGlGcV9aQ2VxUG12Tmw1cGpPYlExQ0Z0QWZzcURzeWVvV0JnZThNc1ZhWXpsVjBPelZjOHczUnhUSGRBTmZUeXQ3cEFxcGpza3l1ZDc2clJxOUJDZ3NNaHozVDRZVTZBM0N0SFQtSklBWlB3SlI2VVhEbFhnYVJxckEyS09FTU4tRmRLWDlSY3kyT0R6ZTlvWHdzUS1SblhfSzVJNjVQNU5nWFB3?oc=5",
       "date": "Tue, 18 Nov 2025 20:21:08 GMT",
@@ -830,6 +838,14 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOF92c2liUFVjX1BXSHhXRmJiM2lVUF9KMlBRX3pJVDgyVkRweDhVZDM2ekVrY1BXZDh6NmQySmVfODJ3MEg1UGFFMlNsZWpPLTBYaEhtcExkUGxsc09tZEsxcDNjemFQSGp4aFlsTG5sMldRRVdualJyWlBuMkZSekJYODNHX1J1UFJ2XzZMQ2w?oc=5",
       "date": "Fri, 28 Apr 2017 07:00:00 GMT",
       "publisher": "Offshore Technology",
+      "kind": "press-lead",
+      "verification": "unverified"
+    },
+    {
+      "title": "Transco Seeks Approval For Northeast Supply Enhancement Project - Gas Compression Magazine",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORDcyaEJmMUMxVmZMVnZLeVFySmNiNUNkQTlYWkhMbWxSbnJieVdVZnBXQXFEU0RiTGpvWXc1bS1hT0Q2QnA4TUhQYVk5N3c4dnEwMjhFOWQyVVNaRGJGc282aFNtUVBVZEY1bmRyZTZETzBTT3VfNWhhNGp4ZldkQlBJY1hGSjJ1SENUVzZjcFlneUxEaExXQTRsUXAtNjg4SlZELVJNWnF2YnVjaVZj?oc=5",
+      "date": "Wed, 19 Apr 2017 07:00:00 GMT",
+      "publisher": "Gas Compression Magazine",
       "kind": "press-lead",
       "verification": "unverified"
     },
