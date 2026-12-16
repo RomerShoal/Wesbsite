@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16 06:37 UTC",
+  "checked_at": "2026-12-16 21:48 UTC",
   "items": [
     {
       "title": "Official page content changed — Williams NESE application",
@@ -7,7 +7,15 @@
       "date": "2026-12-16",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-16T06:37:37.942845+00:00"
+      "discovered_at": "2026-12-16T21:48:42.649108+00:00"
+    },
+    {
+      "title": "Official page content changed — NJDEP bulletin",
+      "url": "https://dep.nj.gov/bulletin/",
+      "date": "2026-12-16",
+      "kind": "official-change",
+      "verification": "unverified",
+      "discovered_at": "2026-12-16T21:48:42.649108+00:00"
     },
     {
       "title": "Official page content changed — NYSDEC notices",
@@ -15,7 +23,15 @@
       "date": "2026-12-16",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-16T06:37:37.942845+00:00"
+      "discovered_at": "2026-12-16T21:48:42.649108+00:00"
+    },
+    {
+      "title": "Official page content changed — USACE NY District",
+      "url": "https://www.nan.usace.army.mil/Missions/Regulatory/Regulatory-Public-Notices/",
+      "date": "2026-12-16",
+      "kind": "official-change",
+      "verification": "unverified",
+      "discovered_at": "2026-12-16T21:48:42.649108+00:00"
     },
     {
       "title": "Official page content changed — ACHP",
@@ -23,7 +39,7 @@
       "date": "2026-12-16",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-16T06:37:37.942845+00:00"
+      "discovered_at": "2026-12-16T21:48:42.649108+00:00"
     },
     {
       "title": "Official page content changed — NJ HPO",
@@ -31,7 +47,7 @@
       "date": "2026-12-16",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-16T06:37:37.942845+00:00"
+      "discovered_at": "2026-12-16T21:48:42.649108+00:00"
     },
     {
       "title": "Official page content changed — NY SHPO",
@@ -40,22 +56,6 @@
       "kind": "official-change",
       "verification": "unverified",
       "discovered_at": "2026-12-16T06:37:37.942845+00:00"
-    },
-    {
-      "title": "Support the groups opposing NESE pipeline project that are putting pressure on politicians - njtoday.news",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSjhUNXpTRVJqTkw5NHhHaHN5eTNFSU0yZ3BxbnFRSDBMUElXWUxmZVRKbDRsSHJJN0dOWkNSSDJ5NmhtSUJmNjJCWXdxUlU4ejlVYjN6UkRuN2o2MnlmTGRkVExOMldSWVNXUUl0a0R2RndGTlhDZVRUTFh5a3RsQ09kMS1CZ0lLMndfN2VYQ1p5aVJERFVGd09paW5odE9xUE1sMUM5ZFI5SFptYm5DYThBaTVXUHV5ZkJNNTBsV1A?oc=5",
-      "date": "Tue, 15 Dec 2026 21:30:45 GMT",
-      "publisher": "njtoday.news",
-      "kind": "press-lead",
-      "verification": "unverified"
-    },
-    {
-      "title": "Official page content changed — USACE NY District",
-      "url": "https://www.nan.usace.army.mil/Missions/Regulatory/Regulatory-Public-Notices/",
-      "date": "2026-12-15",
-      "kind": "official-change",
-      "verification": "unverified",
-      "discovered_at": "2026-12-15T10:51:44.847696+00:00"
     }
   ],
   "press_archive": [
@@ -652,6 +652,14 @@
       "verification": "unverified"
     },
     {
+      "title": "Staten Island BP Fossella Opposes Williams NESE Pipeline - Food & Water Watch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZWlNVkc1Mi1MNTA1b2xSV2I4cVRRSXJBOGpDaVIyemY5ajVwcm9tUFVHVnh4UEFMU29YTzVGN2xQRElRTzhJbW0xUVZ3NWVxcmY4MENrcmg0TUtjTFFoV3JuMHNDX01mS1N2cVRaQllLMHdNcnIxaGxLbW00SkJmeDJ0UjdVamlVOVhuSnpTVTdmeXJraXU4QmFfczIwd1Z6UTVzaVpWckRJXzFB?oc=5",
+      "date": "Wed, 03 Sep 2025 07:00:00 GMT",
+      "publisher": "Food & Water Watch",
+      "kind": "press-lead",
+      "verification": "unverified"
+    },
+    {
       "title": "Rep. Nadler Leads Letter to Governor Hochul and NYSDEC Commissioner Lefton on Extending Public Comment and Hearings for Northeast Supply Enhancement Project - Congressman Jerrold Nadler (.gov)",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yWVJaQUZHVHl1WGZnUnYtRjM3YTJDTGg4MlRxcE1uVTVyS19OQVJuTzk5VE1BNEg0dHBtS2xacUhScHNWMjEyYmxwcFU4Ri1nMlUwV0x2dnl3SjlSS0xjRXJTT24tekxRRDlJdVdqc0JCN1hSVlE?oc=5",
       "date": "Wed, 13 Aug 2025 07:00:00 GMT",
@@ -888,7 +896,7 @@
     "Williams NESE application": "reachable",
     "NJDEP bulletin": "reachable",
     "NYSDEC notices": "reachable",
-    "USACE NY District": "inaccessible: TimeoutError",
+    "USACE NY District": "reachable",
     "FERC eLibrary": "reachable",
     "ACHP": "reachable",
     "NJ HPO": "reachable",
