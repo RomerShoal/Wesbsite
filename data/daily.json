@@ -1,64 +1,96 @@
 {
-  "checked_at": "2026-12-16 21:48 UTC",
+  "checked_at": "2026-12-17 18:29 UTC",
   "items": [
+    {
+      "title": "Official page content changed — NJDEP NESE",
+      "url": "https://dep.nj.gov/nese/",
+      "date": "2026-12-17",
+      "kind": "official-change",
+      "verification": "unverified",
+      "discovered_at": "2026-12-17T18:29:00.689340+00:00"
+    },
     {
       "title": "Official page content changed — Williams NESE application",
       "url": "https://www.williams.com/nese-njdep-application/",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-16T21:48:42.649108+00:00"
+      "discovered_at": "2026-12-17T18:29:00.689340+00:00"
     },
     {
       "title": "Official page content changed — NJDEP bulletin",
       "url": "https://dep.nj.gov/bulletin/",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-16T21:48:42.649108+00:00"
+      "discovered_at": "2026-12-17T18:29:00.689340+00:00"
     },
     {
       "title": "Official page content changed — NYSDEC notices",
       "url": "https://dec.ny.gov/news/environmental-notice-bulletin",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-16T21:48:42.649108+00:00"
+      "discovered_at": "2026-12-17T18:29:00.689340+00:00"
     },
     {
       "title": "Official page content changed — USACE NY District",
       "url": "https://www.nan.usace.army.mil/Missions/Regulatory/Regulatory-Public-Notices/",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-16T21:48:42.649108+00:00"
+      "discovered_at": "2026-12-17T18:29:00.689340+00:00"
     },
     {
       "title": "Official page content changed — ACHP",
       "url": "https://www.achp.gov/",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-16T21:48:42.649108+00:00"
+      "discovered_at": "2026-12-17T18:29:00.689340+00:00"
     },
     {
       "title": "Official page content changed — NJ HPO",
       "url": "https://dep.nj.gov/hpo/",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-16T21:48:42.649108+00:00"
+      "discovered_at": "2026-12-17T18:29:00.689340+00:00"
     },
     {
-      "title": "Official page content changed — NY SHPO",
-      "url": "https://parks.ny.gov/shpo/",
-      "date": "2026-12-16",
-      "kind": "official-change",
-      "verification": "unverified",
-      "discovered_at": "2026-12-16T06:37:37.942845+00:00"
+      "title": "Franklin, Somerset County Officials Renew Opposition to NESE Pipeline Ahead of January Hearing - TAPinto",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZGVHM3FDTlRudC1pYXFBR3RzRGxwbU5MWUZLclZOcjB0MXBiMlRBX0Q0Nkd2TnE3MTJpYVBFcEdDaDVTaVctQlJDOEpWN3J2a0VyWkhHbWg0SXE1cF9jbkwwbG92Y1FkQ3Y4dy1uTlA2TTRETngtdWlEcXRLSjZmemtrbWVJZmhQdmZJMlhRckRQM2lxVUt0RlExYWMtYVZRRElLYzRsUjVUdmYzLTJwVmg4Z1J6UW5VYzhfZUZIMFdmNkZPUWRZRGMwS1QwSmtDeTlhMGRsWWdsZGNhSnZBVVBwS0tQaXhMRVZaWFR5Ql91TzF0MVVkM1JhUi12WklqUXFiZlVWOHJ0UQ?oc=5",
+      "date": "Thu, 17 Dec 2026 04:45:00 GMT",
+      "publisher": "TAPinto",
+      "kind": "press-lead",
+      "verification": "unverified"
+    },
+    {
+      "title": "Transco Cleared to Begin Work at NESE Compressor Station 200 - Pipeline and Gas Journal",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON1p6M0V2OEEtbXFuQ3R4QzJiYUVBeVBVWUN4M0szby04LV96YWZxRmluMEhPbkpudGpyS1ZQcGQxeG5CLXlhSG1oSEpualRKX0lhU3JhbGluV1BTcXZ3ZzZhQ1o5MkhOMTdLd1FoakJxUkswSnhwNERZb0hRT3JBalFHRFhDbnpwWE9fSFZMcDcxRU10ZzhQQ0VLMGh4V0RQenQzS1FYRUpCNjlHZUFTbHVENzA3WTVTbGUtdWtPNU1PZlNBa1AxUjFBRTJpLWNLMFlB?oc=5",
+      "date": "Thu, 17 Dec 2026 17:07:22 GMT",
+      "publisher": "Pipeline and Gas Journal",
+      "kind": "press-lead",
+      "verification": "unverified"
     }
   ],
   "press_archive": [
+    {
+      "title": "Transco Cleared to Begin Work at NESE Compressor Station 200 - Pipeline and Gas Journal",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON1p6M0V2OEEtbXFuQ3R4QzJiYUVBeVBVWUN4M0szby04LV96YWZxRmluMEhPbkpudGpyS1ZQcGQxeG5CLXlhSG1oSEpualRKX0lhU3JhbGluV1BTcXZ3ZzZhQ1o5MkhOMTdLd1FoakJxUkswSnhwNERZb0hRT3JBalFHRFhDbnpwWE9fSFZMcDcxRU10ZzhQQ0VLMGh4V0RQenQzS1FYRUpCNjlHZUFTbHVENzA3WTVTbGUtdWtPNU1PZlNBa1AxUjFBRTJpLWNLMFlB?oc=5",
+      "date": "Thu, 17 Dec 2026 17:07:22 GMT",
+      "publisher": "Pipeline and Gas Journal",
+      "kind": "press-lead",
+      "verification": "unverified"
+    },
+    {
+      "title": "Franklin, Somerset County Officials Renew Opposition to NESE Pipeline Ahead of January Hearing - TAPinto",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZGVHM3FDTlRudC1pYXFBR3RzRGxwbU5MWUZLclZOcjB0MXBiMlRBX0Q0Nkd2TnE3MTJpYVBFcEdDaDVTaVctQlJDOEpWN3J2a0VyWkhHbWg0SXE1cF9jbkwwbG92Y1FkQ3Y4dy1uTlA2TTRETngtdWlEcXRLSjZmemtrbWVJZmhQdmZJMlhRckRQM2lxVUt0RlExYWMtYVZRRElLYzRsUjVUdmYzLTJwVmg4Z1J6UW5VYzhfZUZIMFdmNkZPUWRZRGMwS1QwSmtDeTlhMGRsWWdsZGNhSnZBVVBwS0tQaXhMRVZaWFR5Ql91TzF0MVVkM1JhUi12WklqUXFiZlVWOHJ0UQ?oc=5",
+      "date": "Thu, 17 Dec 2026 04:45:00 GMT",
+      "publisher": "TAPinto",
+      "kind": "press-lead",
+      "verification": "unverified"
+    },
     {
       "title": "Support the groups opposing NESE pipeline project that are putting pressure on politicians - njtoday.news",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSjhUNXpTRVJqTkw5NHhHaHN5eTNFSU0yZ3BxbnFRSDBMUElXWUxmZVRKbDRsSHJJN0dOWkNSSDJ5NmhtSUJmNjJCWXdxUlU4ejlVYjN6UkRuN2o2MnlmTGRkVExOMldSWVNXUUl0a0R2RndGTlhDZVRUTFh5a3RsQ09kMS1CZ0lLMndfN2VYQ1p5aVJERFVGd09paW5odE9xUE1sMUM5ZFI5SFptYm5DYThBaTVXUHV5ZkJNNTBsV1A?oc=5",
