@@ -1,0 +1,19 @@
+name: Clip robot
+on:
+  push:
+    branches: [clip-robot]
+    paths: [clip-robot/pilot.txt, clip-robot/links.txt, .github/workflows/clip-robot.yml]
+  workflow_dispatch:
+jobs:
+  clip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg jq
+      - run: pip install -U yt-dlp
+      - run: bash clip-robot/clip.sh clip-robot/pilot.txt out 14
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clips
+          path: out/
+          retention-days: 14
