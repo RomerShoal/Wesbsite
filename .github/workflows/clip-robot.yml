@@ -12,6 +12,8 @@ jobs:
       - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg jq
       - run: pip install -U yt-dlp
       - run: bash clip-robot/clip.sh clip-robot/pilot.txt out 14
+      - name: Print captions for script writing
+        run: for f in out/*.json; do echo "=== $f"; cat "$f"; echo; done
       - uses: actions/upload-artifact@v4
         with:
           name: clips
