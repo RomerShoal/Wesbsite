@@ -14,6 +14,12 @@ jobs:
       - run: bash clip-robot/clip.sh clip-robot/pilot.txt out 14
       - name: Print captions for script writing
         run: for f in out/*.json; do echo "=== $f"; cat "$f"; echo; done
+      - name: Print contact sheets for script writing
+        run: |
+          for f in out/*.mp4; do
+            ffmpeg -nostdin -loglevel error -y -i "$f" -vf "fps=4/14,scale=180:-2,tile=4x1" -frames:v 1 -q:v 6 sheet.jpg
+            echo "=== SHEET $(basename "$f" .mp4)"; base64 -w0 sheet.jpg; echo; echo "=== END"
+          done
       - uses: actions/upload-artifact@v4
         with:
           name: clips
