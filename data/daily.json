@@ -1,49 +1,49 @@
 {
-  "checked_at": "2026-12-22 19:56 UTC",
+  "checked_at": "2026-12-23 19:37 UTC",
   "items": [
     {
       "title": "Official page content changed — Williams NESE application",
       "url": "https://www.williams.com/nese-njdep-application/",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-22T19:56:31.913492+00:00"
-    },
-    {
-      "title": "Official page content changed — NJDEP bulletin",
-      "url": "https://dep.nj.gov/bulletin/",
-      "date": "2026-12-22",
-      "kind": "official-change",
-      "verification": "unverified",
-      "discovered_at": "2026-12-22T19:56:31.913492+00:00"
+      "discovered_at": "2026-12-23T19:37:28.294002+00:00"
     },
     {
       "title": "Official page content changed — NYSDEC notices",
       "url": "https://dec.ny.gov/news/environmental-notice-bulletin",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-22T19:56:31.913492+00:00"
+      "discovered_at": "2026-12-23T19:37:28.294002+00:00"
     },
     {
       "title": "Official page content changed — USACE NY District",
       "url": "https://www.nan.usace.army.mil/Missions/Regulatory/Regulatory-Public-Notices/",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-22T19:56:31.913492+00:00"
+      "discovered_at": "2026-12-23T19:37:28.294002+00:00"
     },
     {
       "title": "Official page content changed — ACHP",
       "url": "https://www.achp.gov/",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-22T19:56:31.913492+00:00"
+      "discovered_at": "2026-12-23T19:37:28.294002+00:00"
     },
     {
       "title": "Official page content changed — NJ HPO",
       "url": "https://dep.nj.gov/hpo/",
+      "date": "2026-12-23",
+      "kind": "official-change",
+      "verification": "unverified",
+      "discovered_at": "2026-12-23T19:37:28.294002+00:00"
+    },
+    {
+      "title": "Official page content changed — NJDEP bulletin",
+      "url": "https://dep.nj.gov/bulletin/",
       "date": "2026-12-22",
       "kind": "official-change",
       "verification": "unverified",
