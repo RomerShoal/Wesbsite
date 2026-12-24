@@ -1,56 +1,64 @@
 {
-  "checked_at": "2026-12-23 19:37 UTC",
+  "checked_at": "2026-12-24 19:33 UTC",
   "items": [
     {
       "title": "Official page content changed — Williams NESE application",
       "url": "https://www.williams.com/nese-njdep-application/",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-23T19:37:28.294002+00:00"
+      "discovered_at": "2026-12-24T19:33:39.501153+00:00"
     },
     {
       "title": "Official page content changed — NYSDEC notices",
       "url": "https://dec.ny.gov/news/environmental-notice-bulletin",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-23T19:37:28.294002+00:00"
+      "discovered_at": "2026-12-24T19:33:39.501153+00:00"
     },
     {
       "title": "Official page content changed — USACE NY District",
       "url": "https://www.nan.usace.army.mil/Missions/Regulatory/Regulatory-Public-Notices/",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-23T19:37:28.294002+00:00"
+      "discovered_at": "2026-12-24T19:33:39.501153+00:00"
     },
     {
       "title": "Official page content changed — ACHP",
       "url": "https://www.achp.gov/",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-23T19:37:28.294002+00:00"
+      "discovered_at": "2026-12-24T19:33:39.501153+00:00"
     },
     {
       "title": "Official page content changed — NJ HPO",
       "url": "https://dep.nj.gov/hpo/",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "kind": "official-change",
       "verification": "unverified",
-      "discovered_at": "2026-12-23T19:37:28.294002+00:00"
+      "discovered_at": "2026-12-24T19:33:39.501153+00:00"
     },
     {
-      "title": "Official page content changed — NJDEP bulletin",
-      "url": "https://dep.nj.gov/bulletin/",
-      "date": "2026-12-22",
-      "kind": "official-change",
-      "verification": "unverified",
-      "discovered_at": "2026-12-22T19:56:31.913492+00:00"
+      "title": "NESE Pipeline Proposal Lives Again - Two River Times",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWT2xNNW1hQjlxUE5pUTdVTlBXVld2ODhhU1ozYnRBQURDa0MxcGVyS3NESlJFNnNNMTl5bTc2amF5NncyN3dXbXhndk5IZ3lFVzNvTE8zMzBlaDR2ZE9oVExMd1FUOF84RXB1cHdn?oc=5",
+      "date": "Thu, 24 Dec 2026 08:00:00 GMT",
+      "publisher": "Two River Times",
+      "kind": "press-lead",
+      "verification": "unverified"
     }
   ],
   "press_archive": [
+    {
+      "title": "NESE Pipeline Proposal Lives Again - Two River Times",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWT2xNNW1hQjlxUE5pUTdVTlBXVld2ODhhU1ozYnRBQURDa0MxcGVyS3NESlJFNnNNMTl5bTc2amF5NncyN3dXbXhndk5IZ3lFVzNvTE8zMzBlaDR2ZE9oVExMd1FUOF84RXB1cHdn?oc=5",
+      "date": "Thu, 24 Dec 2026 08:00:00 GMT",
+      "publisher": "Two River Times",
+      "kind": "press-lead",
+      "verification": "unverified"
+    },
     {
       "title": "Transco Cleared to Begin Work at NESE Compressor Station 200 - Pipeline and Gas Journal",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON1p6M0V2OEEtbXFuQ3R4QzJiYUVBeVBVWUN4M0szby04LV96YWZxRmluMEhPbkpudGpyS1ZQcGQxeG5CLXlhSG1oSEpualRKX0lhU3JhbGluV1BTcXZ3ZzZhQ1o5MkhOMTdLd1FoakJxUkswSnhwNERZb0hRT3JBalFHRFhDbnpwWE9fSFZMcDcxRU10ZzhQQ0VLMGh4V0RQenQzS1FYRUpCNjlHZUFTbHVENzA3WTVTbGUtdWtPNU1PZlNBa1AxUjFBRTJpLWNLMFlB?oc=5",
